@@ -1,4 +1,4 @@
-# LiveArt Image Editor
+# Namor Image Editor
 
 Browser-based image editor for print-prep style workflows. The implementation focuses on a replayable edit model: the original image stays immutable, while crop, adjustments, filters, and exports are derived from versioned operations.
 
